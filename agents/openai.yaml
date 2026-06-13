@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Snapshot Journal"
+  short_description: "Keep concise project handoff snapshots"
+  default_prompt: "Use $agent-snapshot-journal to record the current changes and handoff context."
